@@ -1,0 +1,257 @@
+ :root {
+	--bg-color: #0b0d12;
+	--card-bg: #111827;
+	--primary-blue: #1d428a;
+	--accent-red: #c8102e;
+	--text-main: #f9fafb;
+	--text-muted: #d1d5db;
+	--border-color: #1f2937;
+}
+
+body.light-mode {
+	--bg-color: #f3f4f6;
+	--card-bg: #ffffff;
+	--primary-blue: #1d428a;
+	--accent-red: #c8102e;
+	--text-main: #111827;
+	--text-muted: #4b5563;
+	--border-color: #d1d5db;
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+	background-color: var(--bg-color);
+	color: var(--text-main);
+	line-height: 1.6;
+	transition: background-color 0.3s, color 0.3s;
+}
+
+/* Navigation */
+header {
+	background-color: var(--primary-blue);
+	border-bottom: 3px solid var(--accent-red);
+	padding: 1rem 5%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.logo {
+	font-size: 1.5rem;
+	font-weight: bold;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+.logo span {
+	color: #ff4d6d;
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+	gap: 1.5rem;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+nav a {
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+	border-bottom: 2px solid var(--accent-red);
+	padding-bottom: 3px;
+}
+
+/* Buttons */
+.btn {
+	display: inline-block;
+	background-color: var(--accent-red);
+	color: #ffffff;
+	padding: 0.7rem 1.4rem;
+	border: none;
+	border-radius: 5px;
+	text-decoration: none;
+	font-weight: bold;
+	cursor: pointer;
+	margin-top: 1rem;
+}
+
+.btn:hover {
+	background-color: #a00d25;
+}
+
+.theme-btn {
+	background-color: #0b0d12;
+	color: #ffffff;
+	border: 1px solid var(--accent-red);
+	padding: 0.4rem 0.8rem;
+	border-radius: 5px;
+	cursor: pointer;
+	font-weight: bold;
+}
+
+/* Layout Containers */
+.container {
+	max-width: 1000px;
+	margin: 2rem auto;
+	padding: 0 1.5rem;
+}
+
+.hero {
+	background: linear-gradient(135deg, #0b0d12 0%, var(--primary-blue) 100%);
+	border: 1px solid var(--border-color);
+	border-left: 5px solid var(--accent-red);
+	padding: 3rem 2rem;
+	border-radius: 8px;
+	color: #ffffff;
+	margin-bottom: 2rem;
+}
+
+.hero h1 {
+	font-size: 2.3rem;
+	margin-bottom: 0.8rem;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 1.5rem;
+	margin: 1.5rem 0;
+}
+
+.card {
+	background-color: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-top: 4px solid var(--primary-blue);
+	padding: 1.5rem;
+	border-radius: 8px;
+}
+
+.card h3 {
+	margin-bottom: 0.7rem;
+	color: #60a5fa;
+}
+
+body.light-mode .card h3 {
+	color: var(--primary-blue);
+}
+
+.card img {
+	width: 100%;
+	height: 180px;
+	object-fit: cover;
+	border-radius: 5px;
+	margin-bottom: 1rem;
+}
+
+ul.styled-list {
+	margin-left: 1.5rem;
+	margin-top: 0.5rem;
+}
+
+ul.styled-list li {
+	margin-bottom: 0.5rem;
+}
+
+/* Tables */
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 1.5rem 0;
+	background-color: var(--card-bg);
+}
+
+th,
+td {
+	padding: 0.9rem;
+	text-align: left;
+	border-bottom: 1px solid var(--border-color);
+}
+
+th {
+	background-color: var(--primary-blue);
+	color: #ffffff;
+}
+
+tr:hover {
+	background-color: rgba(29, 66, 138, 0.2);
+}
+
+/* Search Input & Accordion */
+.search-box {
+	width: 100%;
+	padding: 0.8rem;
+	margin-top: 1rem;
+	border-radius: 5px;
+	border: 2px solid var(--primary-blue);
+	background-color: var(--card-bg);
+	color: var(--text-main);
+	font-size: 1rem;
+}
+
+.accordion-header {
+	background-color: var(--primary-blue);
+	color: #ffffff;
+	padding: 1rem;
+	margin-top: 0.8rem;
+	border-radius: 5px;
+	cursor: pointer;
+	font-weight: bold;
+	border-left: 4px solid var(--accent-red);
+}
+
+.accordion-body {
+	display: none;
+	background-color: var(--card-bg);
+	padding: 1rem;
+	border: 1px solid var(--border-color);
+	border-top: none;
+}
+
+/* Quiz */
+.quiz-question {
+	background-color: var(--card-bg);
+	padding: 1.2rem;
+	margin-bottom: 1rem;
+	border-radius: 6px;
+	border-left: 4px solid var(--primary-blue);
+}
+
+.quiz-question label {
+	display: block;
+	margin: 0.4rem 0;
+	cursor: pointer;
+}
+
+#quiz-result {
+	margin-top: 1rem;
+	font-size: 1.2rem;
+	font-weight: bold;
+	color: #ff4d6d;
+}
+
+/* Footer */
+footer {
+	background-color: #07090d;
+	color: #d1d5db;
+	text-align: center;
+	padding: 2rem 1rem;
+	margin-top: 3rem;
+	border-top: 3px solid var(--primary-blue);
+}
+
+footer a {
+	color: #60a5fa;
+}

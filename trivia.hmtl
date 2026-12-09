@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Bballanylaist | Stats &amp; Trivia</title>
+	<link rel="stylesheet" href="style.css" />
+	<script src="https://jquery.com"></script>
+</head>
+<body>
+	<header>
+		<a href="index.html" class="logo">Bball<span>anylaist</span></a>
+		<nav>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="origins.html">How It Was Created</a></li>
+				<li><a href="contracts.html">Money &amp; Contracts</a></li>
+				<li><a href="trivia.html" class="active">Stats &amp; Trivia</a></li>
+				<li><button id="theme-toggle" class="theme-btn">Light Mode</button></li>
+			</ul>
+		</nav>
+	</header>
+	<main class="container">
+		<section class="hero">
+			<h1>Basketball History &amp; Money Quiz</h1>
+			<p>Test what you learned about the creation of basketball and the history of NBA contracts!</p>
+		</section>
+		<form id="bball-quiz">
+			<div class="quiz-question">
+				<p><strong>1. In what year did Dr. James Naismith invent basketball?</strong></p>
+				<label><input type="radio" name="q1" value="1891" /> 1891</label>
+				<label><input type="radio" name="q1" value="1920" /> 1920</label>
+				<label><input type="radio" name="q1" value="1946" /> 1946</label>
+			</div>
+			<div class="quiz-question">
+				<p><strong>2. What were the very first basketball hoops made out of?</strong></p>
+				<label><input type="radio" name="q2" value="iron" /> Iron rims with nylon nets</label>
+				<label><input type="radio" name="q2" value="peach" /> Wooden peach baskets</label>
+				<label><input type="radio" name="q2" value="cardboard" /> Cardboard boxes</label>
+			</div>
+			<div class="quiz-question">
+				<p><strong>3. What year did the NBA introduce its first modern salary cap?</strong></p>
+				<label><input type="radio" name="q3" value="1954" /> 1954</label>
+				<label><input type="radio" name="q3" value="1984" /> 1984</label>
+				<label><input type="radio" name="q3" value="2005" /> 2005</label>
+			</div>
+			<button type="submit" class="btn">Submit Quiz</button>
+		</form>
+		<div id="quiz-result"></div>
+		<div class="card" style="margin-top: 2rem;">
+			<h3>Project Credits &amp; External Resources</h3>
+			<ul class="styled-list">
+				<li><a href="https://nba.com" target="_blank" rel="noopener noreferrer">Official NBA History Archive</a></li>
+				<li><a href="https://hoophall.com" target="_blank" rel="noopener noreferrer">Naismith Memorial Basketball Hall of Fame</a></li>
+				<li><a href="https://basketball-reference.com" target="_blank" rel="noopener noreferrer">Basketball-Reference Statistics &amp; Contracts</a></li>
+			</ul>
+		</div>
+	</main>
+	<footer>
+		<p>&copy; 2026 Bballanylaist.github.io | Created for Software Technology Final Project</p>
+	</footer>
+	<script src="script.js"></script>
+</body>
+</html>

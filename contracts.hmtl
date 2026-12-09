@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Bballanylaist | Money &amp; Contracts</title>
+	<link rel="stylesheet" href="style.css" />
+	<script src="https://jquery.com"></script>
+</head>
+<body>
+	<header>
+		<a href="index.html" class="logo">Bball<span>anylaist</span></a>
+		<nav>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="origins.html">How It Was Created</a></li>
+				<li><a href="contracts.html" class="active">Money &amp; Contracts</a></li>
+				<li><a href="trivia.html">Stats &amp; Trivia</a></li>
+				<li><button id="theme-toggle" class="theme-btn">Light Mode</button></li>
+			</ul>
+		</nav>
+	</header>
+	<main class="container">
+		<section class="hero">
+			<h1>How Money &amp; Contracts Entered Basketball</h1>
+			<p>From players earning $15 a game in the 1940s to $300+ million supermax extensions today.</p>
+		</section>
+		<div class="card">
+			<h3>Key Financial Turning Points</h3>
+			<ul class="styled-list">
+				<li><strong>Early Pro Era (1940s–1950s):</strong> Average NBA salaries were around $4,000–$5,000 per year. Players had no pension, no free agency, and worked summer jobs.</li>
+				<li><strong>ABA Competition &amp; Free Agency (1970s):</strong> When the rival ABA offered huge contracts to stars like Julius Erving, NBA salaries skyrocketed and Oscar Robertson helped win free agency rights in 1976.</li>
+				<li><strong>The 1984 Salary Cap:</strong> Led by Commissioner David Stern, Magic Johnson, and Larry Bird, TV ratings surged and the NBA created a revenue-sharing salary cap.</li>
+				<li><strong>Modern TV Deals &amp; Supermax Contracts:</strong> Multi-billion-dollar national and streaming broadcast deals pushed team salary caps past $140 million, allowing superstar extensions over $300 million.</li>
+			</ul>
+		</div>
+		<h2 style="margin-top: 2rem;">Contract Milestones Across NBA History</h2>
+		<p>Use the search box below to filter by player, year, or contract milestone:</p>
+		<input type="text" id="contract-search" class="search-box" placeholder="Search by player name, year, or amount (e.g., Jordan, 1997, $300M)..." />
+		<table id="contracts-table">
+			<thead>
+				<tr>
+					<th>Year</th>
+					<th>Player</th>
+					<th>Contract / Salary</th>
+					<th>Why It Made History</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>1946</td>
+					<td>Average NBA Player</td>
+					<td>~$4,500 / year</td>
+					<td>First season of the BAA; players had no guaranteed contracts.</td>
+				</tr>
+				<tr>
+					<td>1965</td>
+					<td>Bill Russell</td>
+					<td>$100,001 / year</td>
+					<td>First NBA player to earn $100,000+ (paid $1 more than Wilt Chamberlain).</td>
+				</tr>
+				<tr>
+					<td>1981</td>
+					<td>Magic Johnson</td>
+					<td>$25 Million (25 yrs)</td>
+					<td>Record-setting long-term deal with the Los Angeles Lakers.</td>
+				</tr>
+				<tr>
+					<td>1997</td>
+					<td>Michael Jordan</td>
+					<td>$33.1 Million (1 yr)</td>
+					<td>First single-season salary above $30 million—more than the entire team salary cap.</td>
+				</tr>
+				<tr>
+					<td>2023</td>
+					<td>Jaylen Brown</td>
+					<td>$304 Million (5 yrs)</td>
+					<td>First $300+ million supermax contract in NBA history.</td>
+				</tr>
+				<tr>
+					<td>2024</td>
+					<td>Jayson Tatum</td>
+					<td>$314 Million (5 yrs)</td>
+					<td>Surpassed the $310M mark following Boston's championship run.</td>
+				</tr>
+			</tbody>
+		</table>
+	</main>
+	<footer>
+		<p>&copy; 2026 Bballanylaist.github.io | Created for Software Technology Final Project</p>
+		<p>Sources: <a href="https://basketball-reference.com" target="_blank">Basketball-Reference Contracts</a> | <a href="https://spotrac.com" target="_blank">Spotrac NBA Salaries</a></p>
+	</footer>
+	<script src="script.js"></script>
+</body>
+</html>
